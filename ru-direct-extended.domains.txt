@@ -1259,7 +1259,6 @@ nsrd.ru
 ntagil.org
 nuc-cdp.digital.gov.ru
 nuc-cdp.voskhod.ru
-nuum.ru
 nvkb.ru
 o.5ka.ru
 o.ivi.ru
@@ -1575,7 +1574,6 @@ sfr.gov.ru
 shop.megafon.ru
 shop.mts.ru
 showcase-image.samokat.ru
-showip.net
 si.t-bank-app.ru
 sign-sdk.gosuslugi.ru
 site.saby.ru
@@ -2059,7 +2057,6 @@ yanao.ru
 yandex.net
 yandex.ru
 yandex.taxi
-yandexbank.ru
 yandexcloud-api.t2.ru
 yaroslavl.ru
 yarregion.ru
